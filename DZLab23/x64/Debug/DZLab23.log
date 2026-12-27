@@ -1,0 +1,3 @@
+﻿  DZLab23.c
+C:\Users\PC-DASHA\source\repos\DZLab23\DZLab23.c(52,5): warning C4013: SetConsoleOutputCP: нет определения; предполагается "extern" с возвратом типа "int"
+  DZLab23.vcxproj -> C:\Users\PC-DASHA\source\repos\Lab23\x64\Debug\DZLab23.exe
